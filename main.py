@@ -78,34 +78,15 @@ for i in range(100):
 while partie_terminee == False and decouvertes < 95:
 
     # On demande les coordonnees
-    ligne = int(input("Entrez votre ligne entre 0 et 9 : "))
-    colonne = int(input("Entrez votre colonne entre 0 et 9 : "))
-
-    # On verifie que les coordonnees sont valides
-    while ligne < 0 or ligne > 9 or colonne < 0 or colonne > 9:
-        print("Coordonnees invalides !")
-
-        ligne = int(input("Entrez votre ligne entre 0 et 9 : "))
-        colonne = int(input("Entrez votre colonne entre 0 et 9 : "))
-
-    # On transforme les coordonnees en position dans la liste
-    position = ligne * 10 + colonne
-
-    # On verifie si la case a deja ete decouverte
-    while visible[position] == True:
-        print("Cette case a deja ete decouverte !")
-
-        ligne = int(input("Entrez votre ligne entre 0 et 9 : "))
-        colonne = int(input("Entrez votre colonne entre 0 et 9 : "))
-
-        # On verifie les coordonnees
-        while ligne < 0 or ligne > 9 or colonne < 0 or colonne > 9:
-            print("Coordonnees invalides !")
-
-            ligne = int(input("Entrez votre ligne entre 0 et 9 : "))
-            colonne = int(input("Entrez votre colonne entre 0 et 9 : "))
-
+    while True:
+        ligne = demander_nombre("Entrez votre ligne entre 0 et 9 : ")
+        colonne = demander_nombre("Entrez votre colonne entre 0 et 9 : ")
         position = ligne * 10 + colonne
+
+        if not visible[position]:
+            break
+
+        print("Cette case a deja ete decouverte !")
 
     # On verifie si le joueur a perdu
     if grille[position] == -1:
