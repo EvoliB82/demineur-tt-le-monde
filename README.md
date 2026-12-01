@@ -88,9 +88,4 @@ La partie se termine lorsque le joueur découvre une bombe ou découvre les 95 c
 - Découvrir une bombe met fin à la partie.
 - Un drapeau sert à marquer une case suspectée de contenir une bombe ; il ne garantit pas que cette case est une bombe.
 
-## Améliorations possibles
-- Ajouter un compteur de drapeaux et de bombes restantes.
-- Ajouter un chronomètre et un nombre de coups.
-- Permettre de recommencer une partie sans relancer le programme.
-- Ajouter plusieurs niveaux de difficulté.
-- Créer une interface graphique ou une version web.
+
