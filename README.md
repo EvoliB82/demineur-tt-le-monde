@@ -21,18 +21,17 @@ Ce projet est un démineur en Python jouable dans un terminal. Le jeu utilise un
 
 ## Installation et lancement
 1. Télécharger ou cloner le dépôt.
-2. Enregistrer le programme dans un fichier, par exemple `demineur.py`.
-3. Ouvrir un terminal dans le dossier du projet.
-4. Exécuter :
+2. Ouvrir un terminal dans le dossier du projet.
+3. Exécuter :
 
 ```bash
-python demineur.py
+python main.py
 ```
 
 Selon l'installation de Python, la commande peut aussi être :
 
 ```bash
-python3 demineur.py
+python3 main.py
 ```
 
 ## Comment jouer
